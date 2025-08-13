@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Inglizcha ⇄ O‘zbekcha Tarjimon</title>
+	<link rel="icon" href="ar_logo_circle.png">
+	<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+	<div class="container">
+		<h1 class="app-title">Inglizcha ⇄ O‘zbekcha</h1>
+
+		<!-- Ikkita box: foydalanuvchi istaganiga yozadi, ikkinchisida tarjima chiqadi -->
+		<div class="boxes">
+			<div class="box glass">
+				<div class="box-head">
+					<span>English</span>
+					<button class="speak" data-target="enInput" title="Ingliz matnini ovozda o‘qish">🔊</button>
+				</div>
+				<textarea id="enInput" class="box-body" placeholder="Write English here..."></textarea>
+			</div>
+
+			<div class="box glass">
+				<div class="box-head">
+					<span>O‘zbekcha</span>
+					<button class="speak" data-target="uzInput" title="O‘zbek matnini ovozda o‘qish">🔊</button>
+				</div>
+				<textarea id="uzInput" class="box-body" placeholder="O‘zbekcha yozing..."></textarea>
+			</div>
+		</div>
+
+		<!-- History toggle (aylana strelka) -->
+		<div class="history-toolbar">
+			<button id="toggleHistory" class="history-toggle" title="Tarixni ko‘rish/berkitish">🔄 Tarix</button>
+		</div>
+
+		<!-- History panel (boshlang‘ichda yashirin) -->
+		<div id="historyPanel" class="history glass hidden">
+			<div class="history-head">
+				<h3>Tarix</h3>
+				<button id="clearAll" class="clear-all" title="Barcha tarixni o‘chirish">🗑️ Hammasini tozalash</button>
+			</div>
+			<ul id="historyList" class="history-list"></ul>
+		</div>
+	</div>
+
+	<div class="discovery">
+		by <a href="https://github.com/Abdulaziz926" target="_blank">Rakhmanov Abdulaziz</a>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
